@@ -1,15 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 	<LanguageData>
+		<!-- Labels and Titles -->
 		<SRTSExpanded>短程飛船擴展版</SRTSExpanded>
 		<SRTSDef>SRTS Def</SRTSDef>
+
+		<!-- Settings -->
 		<ResetDefault>重置</ResetDefault>
 		<ResetDefaultTooltip>重置爲默認值</ResetDefaultTooltip>
 		<ResetThisSRTS>重置此項</ResetThisSRTS>
 		<ResetAll>重置所有</ResetAll>
+
 		<DefaultValues>默認值</DefaultValues>
 		<CustomValues>自定義值</CustomValues>
+
 		<MainSettings>主菜單設置</MainSettings>
+
 		<PassengerLimit>乘客限制</PassengerLimit>
+
 		<PassengerLimitTooltip>啓用最少和最多乘客人數</PassengerLimitTooltip>
 		<DisplayHomeItems>裝載時顯示所有物品</DisplayHomeItems>
 		<DisplayHomeItemsTooltip>在野外裝載飛船時顯示地圖上所有物品</DisplayHomeItemsTooltip>
@@ -26,10 +33,12 @@
 		<AllowDownedSRTS>允許倒下的小人</AllowDownedSRTS>
 		<AllowUnsecurePrisonerSRTS>允許未關押的俘虜</AllowUnsecurePrisonerSRTS>
 		<AllowCapturablePawnSRTS>允許可俘虜的小人</AllowCapturablePawnSRTS>
+
 		<SOS2Compatibility>Save Our Ship 2 選項</SOS2Compatibility>
 		<SpaceFaring>太空航行</SpaceFaring>
 		<ShuttleBayLanding>在航空港上著陸</ShuttleBayLanding>
 		<NonSpaceFaringSRTS>{0}無法到達軌道</NonSpaceFaringSRTS>
+
 		<SRTSSettings>飛船設置</SRTSSettings>
 		<FlightSpeed>飛行速度(世界地圖)</FlightSpeed>
 		<Instant>瞬間抵達</Instant>
@@ -40,6 +49,7 @@
 		<MaxPassengers>最多乘客</MaxPassengers>
 		<SRTSResearch>研究花費</SRTSResearch>
 		<SRTSResearchRequirements>研究需求</SRTSResearchRequirements>
+		
 		<BombSettings>炸彈設置</BombSettings>
 		<BombSpeed>飛行速度(轟炸)</BombSpeed>
 		<RadiusDrop>爆炸半徑</RadiusDrop>
@@ -49,14 +59,19 @@
 		<DistanceBetweenDrops>投彈間隔</DistanceBetweenDrops>
 		<CellsEndValue>單元格</CellsEndValue>
 		<SingleDrop>單點投彈</SingleDrop>
+		
 		<ResearchSettings>研究</ResearchSettings>
 		<ResearchDef>{0}研究</ResearchDef>
 		<SearchResearch>增加研究經費</SearchResearch>
 		<AddItemSRTS>增加</AddItemSRTS>
 		<RemoveResearch>刪除</RemoveResearch>
 		<RestartGameResearch>重新啓動遊戲以應用設置</RestartGameResearch>
+		
+		<!-- Float Menu -->
 		<BoardSRTS>登上{0}</BoardSRTS>
 		<JoinSRTSGroup>加入登船小組</JoinSRTSGroup>
+		
+		<!-- Messages -->
 		<SRTSNoPilot>飛船需要有人駕駛</SRTSNoPilot>
 		<NotEnoughPilots>駕駛員人數不足</NotEnoughPilots>
 		<TooManyPilots>乘客過多</TooManyPilots>
@@ -66,8 +81,37 @@
 		<CommandAddFuelDescSRTS>用庫存中的燃料加油</CommandAddFuelDescSRTS>
 		<AddFuelSRTSCaravan>{0}燃料已被加入{1}。</AddFuelSRTSCaravan>
 		<NoFuelSRTSCaravan>無可用的燃料</NoFuelSRTSCaravan>
+		
+		<!-- Caravans -->
+
+		<!-- Status and Compatibility-->
 		<CommandLaunchOrbit>發射軌道</CommandLaunchOrbit>
 		<CommandLaunchOrbitDesc>發射到軌道上的位置</CommandLaunchOrbitDesc>
+
+
+		<!-- Gizmo -->
 		<BombTarget>轟炸目標</BombTarget>
 		<BombTargetDesc>在一張地圖上選擇一個目標以投彈。</BombTargetDesc>
+
+		<!--1.6 Odyssey update-->
+		<SRTSPawnsLimitExceeded>已達小人數量上限</SRTSPawnsLimitExceeded>
+		<SRTSSelectLandingSpot>選擇降落點</SRTSSelectLandingSpot>
+		<SRTSLandHere>降落在此處</SRTSLandHere>
+		<SRTSCannotLandHere>無法降落在這裡</SRTSCannotLandHere>
+		<SRTSBombRunTrajectoryIsNotValid>轟炸彈道不正確!</SRTSBombRunTrajectoryIsNotValid>
+		<SRTSChangeBombRunTrajectory>變更轟炸彈道</SRTSChangeBombRunTrajectory>
+		<SRTSBombAndFormCaravan>轟炸後重組旅隊</SRTSBombAndFormCaravan>
+		<SRTSBombAndGoBackToHome>轟炸後回家</SRTSBombAndGoBackToHome>
+		<SRTSCannotFindHomePoint>沒有返回點</SRTSCannotFindHomePoint>
+		<SRTSHomeBeyondMaximumRange>超出最遠距離</SRTSHomeBeyondMaximumRange>
+		<SRTSBombAndLandHere>轟炸後在此降落</SRTSBombAndLandHere>
+		<SRTSSendBombRun>轟炸</SRTSSendBombRun>
+		<SRTSAbort>關於</SRTSAbort>
+		<SRTSNotAbleToLandInSpace>無法在外太空降落</SRTSNotAbleToLandInSpace>
+		<SRTSCooldown>發射冷卻</SRTSCooldown>
+		<SRTSLegacyAutopatcher>Legacy addons autopatcher (requires restart)</SRTSLegacyAutopatcher>
+		<SRTSLegacyAutopatcherTooltip>Enable autopatcher for legacy addons. Requires game restart.</SRTSLegacyAutopatcherTooltip>
+		<SRTSNoBombsLoaded>尚未裝載炸彈</SRTSNoBombsLoaded>
+		<SRTSForceLegacyConverters>Force legacy-ship converter</SRTSForceLegacyConverters>
+		<SRTSForceLegacyConvertersTooltip>May help to fix bugged ships after SRTS and Odyssey update, but will increase load time. Recommended to disable if there's no errors.</SRTSForceLegacyConvertersTooltip>
 	</LanguageData>
